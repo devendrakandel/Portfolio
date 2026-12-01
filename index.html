@@ -2,188 +2,247 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Devendra Kandel | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devendra Kandel | Web &amp; Software Developer</title>
+  <meta name="description"
+    content="Portfolio of Devendra Kandel, a BSc (Hons) Computing student building web and software projects with HTML, CSS, JavaScript, Python, Java and more." />
+  <meta name="theme-color" content="#e70051" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Devendra Kandel | Web &amp; Software Developer" />
+  <meta property="og:description"
+    content="Projects, skills and contact details for Devendra Kandel, an aspiring web and software developer." />
+  <meta property="og:url" content="https://devendrakandel.github.io/Portfolio/" />
+  <link rel="canonical" href="https://devendrakandel.github.io/Portfolio/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- Navbar -->
-  <nav>
-    <div class="logo">Devendra</div>
-    <ul class="nav-links">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About Me</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
+  <header>
+    <nav aria-label="Primary navigation">
+      <a class="logo" href="#home">Devendra</a>
 
-  <!-- Hero Section -->
-  <section id="home" class="hero">
-    <div class="hero-left">
-      <h1>Building things that work, one project at a time.</h1>
-      <p>I'm a BSc (Hons) Computing student at Islington College, focused on web development and software development.
-      </p>
-      <div class="hero-buttons">
-        <a href="#projects" class="btn">View my projects</a>
-        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
-      </div>
-      <div class="hero-stats">
-        <div><strong>3+</strong>PROJECTS</div>
-        <div><strong>6</strong>LANGUAGES</div>
-        <div><strong>2yrs</strong>LEARNING</div>
-      </div>
-    </div>
-    <div class="hero-right">
-      <div class="profile-card">
-        <div class="profile-initials">DK</div>
-        <h2>Devendra Kandel</h2>
-        <p>Aspiring Developer</p>
-        <ul>
-          <li><strong>Studying:</strong> Islington College</li>
-          <li><strong>Degree:</strong> BSc Hons Computing</li>
-          <li><strong>Focus:</strong> Web and Software Development</li>
-          <li><strong>Tools:</strong> Git & GitHub, VS Code</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+      <button class="hamburger" type="button" aria-label="Open navigation menu"
+        aria-controls="primary-navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-  <!-- About Section -->
-  <section id="about" class="about">
-    <div class="about-left">
-      <h2>ABOUT - Who I Am</h2>
-      <p>My Name is <strong>Devendra Kandel</strong>, currently studying <strong>BSc (Hons) Computing</strong> at
-        Islington College.
-        I’m passionate about <strong>web development</strong> and <strong>software development</strong>, and I enjoy
-        creating projects — from small scripts to full front‑end and back‑end applications.</p>
-      <a href="#contact" class="btn">Let's Connect</a>
-    </div>
-    <div class="about-right">
-      <div class="about-box">
-        <h3>Ed<span>Education</span></h3>
-        <p>BSc (Hons) Computing, Islington College</p>
-      </div>
-      <div class="about-box">
-        <h3>Fo<span>Focus</span></h3>
-        <p>Web Development & software development</p>
-      </div>
-      <div class="about-box">
-        <h3>To<span>Tools</span></h3>
-        <p>Git & GitHub, VS Code</p>
-      </div>
-      <div class="about-box">
-        <h3>Go<span>Goals</span></h3>
-        <p>Web & software developer</p>
-      </div>
-    </div>
-  </section>
+      <ul class="nav-links" id="primary-navigation">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-  <!-- Projects Section -->
-  <section id="projects">
-    <h2>Projects</h2>
-    <p>Here are some of my projects...</p>
-    <!-- Add your project cards here -->
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="skills">
-    <h2>Skills</h2>
-    <div class="skills-wrapper">
-      <div class="skills-left">
-        <h3>Languages</h3>
-        <ul>
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>Python</li>
-          <li>Java</li>
-          <li>C</li>
-        </ul>
-
-        <h3>Tools</h3>
-        <ul>
-          <li>Git</li>
-          <li>GitHub</li>
-          <li>VS Code</li>
-          <li>MySQL</li>
-        </ul>
-
-        <h3>Currently Learning</h3>
-        <ul>
-          <li>React</li>
-          <li>SQL</li>
-          <li>PHP</li>
-        </ul>
-      </div>
-
-      <div class="skills-right">
-        <div class="skill-bar">
-          <span>HTML / CSS</span>
-          <div class="bar">
-            <div class="fill" style="width: 90%;"></div>
-          </div>
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h1>Building things that work, one project at a time.</h1>
+        <p>
+          I'm Devendra, a BSc (Hons) Computing student at Islington College focused on
+          web development and software development.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View my projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in touch</a>
         </div>
-        <div class="skill-bar">
-          <span>JavaScript</span>
-          <div class="bar">
-            <div class="fill" style="width: 75%;"></div>
+        <dl class="hero-stats">
+          <div>
+            <dt>Projects</dt>
+            <dd>3</dd>
           </div>
-        </div>
-        <div class="skill-bar">
-          <span>Python</span>
-          <div class="bar">
-            <div class="fill" style="width: 70%;"></div>
+          <div>
+            <dt>Languages</dt>
+            <dd>6</dd>
           </div>
-        </div>
-        <div class="skill-bar">
-          <span>Java</span>
-          <div class="bar">
-            <div class="fill" style="width: 80%;"></div>
+          <div>
+            <dt>Learning</dt>
+            <dd>2 yrs</dd>
           </div>
-        </div>
-        <div class="skill-bar">
-          <span>C</span>
-          <div class="bar">
-            <div class="fill" style="width: 50%;"></div>
-          </div>
-        </div>
-        <div class="skill-bar">
-          <span>Git / GitHub</span>
-          <div class="bar">
-            <div class="fill" style="width: 80%;"></div>
-          </div>
+        </dl>
+      </div>
+
+      <div class="hero-right">
+        <div class="profile-card">
+          <div class="profile-initials" aria-hidden="true">DK</div>
+          <h2>Devendra Kandel</h2>
+          <p class="profile-role">Web &amp; Software Developer</p>
+          <ul>
+            <li><strong>Studying</strong><span>BSc (Hons) Computing</span></li>
+            <li><strong>College</strong><span>Islington College</span></li>
+            <li><strong>Focus</strong><span>Web &amp; software development</span></li>
+            <li><strong>Open to</strong><span>Internships &amp; junior roles</span></li>
+          </ul>
         </div>
       </div>
+    </section>
 
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="contact">
-    <h2>Contact Me</h2>
-    <p>Get in touch with me!</p>
-    <div class="contact-wrapper">
-      <div class="contact-box">
-        <h3>Email</h3>
-        <a href="mailto:devendrakandel9@email.com">devendrakandelofficial@email.com</a>
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="about-left">
+        <h2>About me</h2>
+        <p>
+          I'm currently working towards my <strong>BSc (Hons) in Computing</strong> at
+          Islington College. I enjoy turning ideas into working software — from small
+          scripts to full front-end and back-end applications.
+        </p>
+        <p>
+          My main interests are building accessible interfaces, writing clean code and
+          learning how everything fits together behind the scenes.
+        </p>
+        <a href="#contact" class="btn">Let's connect</a>
       </div>
 
-      <div class = "contact-box">
-        <h3>GitHub</h3>
-        <a href="https://github.com/devendrakandel" target="_blank">github.com/devendrakandel</a>
+      <div class="about-right">
+        <div class="about-box">
+          <h3>Education</h3>
+          <p>BSc (Hons) Computing, Islington College</p>
+        </div>
+        <div class="about-box">
+          <h3>Focus</h3>
+          <p>Web development &amp; software development</p>
+        </div>
+        <div class="about-box">
+          <h3>Toolkit</h3>
+          <p>Git, GitHub, VS Code, MySQL</p>
+        </div>
+        <div class="about-box">
+          <h3>Goal</h3>
+          <p>Grow as a web &amp; software developer</p>
+        </div>
       </div>
+    </section>
 
-      <div class = "contact-box">
-        <h3>LinkedIn</h3>
-        <a href="https://linkedin.com/in/devendra-kandel-a0620737b" target="_blank">linkedin.com/in/devendra-kandel</a>
+    <!-- Projects -->
+    <!-- TODO: Cards 02 and 03 are still sample content — replace them with your real projects. -->
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <p class="section-intro">A few things I've built while learning web and software development.</p>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <span class="project-number" aria-hidden="true">01</span>
+          <h3>FrostWear — Winter Storefront</h3>
+          <p>
+            A responsive, multi-page storefront for winter clothing. It includes searchable product
+            catalogs, a cart drawer with quantity controls and a wishlist that persists in the browser.
+          </p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>JSON</li>
+          </ul>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/hyperbiraj12345-code/FrostWear" target="_blank"
+              rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a>
+            <a class="project-link" href="https://hyperbiraj12345-code.github.io/FrostWear/Pages/Home/index.html"
+              target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <span class="project-number" aria-hidden="true">02</span>
+          <h3>Project Two — Your Title</h3>
+          <p>Replace this with what you personally built, any interesting technical detail and the outcome.</p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>Python</li>
+            <li>MySQL</li>
+          </ul>
+          <a class="project-link" href="https://github.com/devendrakandel" target="_blank"
+            rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project-card">
+          <span class="project-number" aria-hidden="true">03</span>
+          <h3>Project Three — Your Title</h3>
+          <p>Replace this with a short description. Add a live demo link here if you have one.</p>
+          <ul class="tag-list" aria-label="Technologies used">
+            <li>Java</li>
+            <li>Git</li>
+          </ul>
+          <a class="project-link" href="https://github.com/devendrakandel" target="_blank"
+            rel="noopener noreferrer">View code <span aria-hidden="true">↗</span></a>
+        </article>
       </div>
-    </div>
-  </section>
-  <script src="JavaScript.js"></script>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+      <h2>Skills</h2>
+      <p class="section-intro">Languages and tools I use, plus what I'm learning right now.</p>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <ul class="tag-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Java</li>
+            <li>C</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Tools</h3>
+          <ul class="tag-list">
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>VS Code</li>
+            <li>MySQL</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Currently learning</h3>
+          <ul class="tag-list">
+            <li>React</li>
+            <li>SQL</li>
+            <li>PHP</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <h2>Contact me</h2>
+      <p class="section-intro">Have a question, an opportunity or just want to say hello? I'd love to hear from you.</p>
+
+      <div class="contact-wrapper">
+        <!-- TODO: Confirm this email address before publishing. -->
+        <div class="contact-box">
+          <h3>Email</h3>
+          <a href="mailto:devendrakandelofficial@gmail.com">devendrakandelofficial@gmail.com</a>
+        </div>
+        <div class="contact-box">
+          <h3>GitHub</h3>
+          <a href="https://github.com/devendrakandel" target="_blank" rel="noopener noreferrer">github.com/devendrakandel</a>
+        </div>
+        <div class="contact-box">
+          <h3>LinkedIn</h3>
+          <a href="https://linkedin.com/in/devendra-kandel-a0620737b" target="_blank"
+            rel="noopener noreferrer">linkedin.com/in/devendra-kandel</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Devendra Kandel. Built with HTML, CSS and JavaScript.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="javascript.js"></script>
 </body>
 
 </html>
